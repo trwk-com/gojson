@@ -27,12 +27,12 @@ type (
 		ExclMaximum          bool          `json:"exclusiveMaximum,omitempty" yaml:"exclusiveMaximum,omitempty"`
 		MultipleOf           Numeric       `json:"multipleOf,omitempty" yaml:"multipleOf,omitempty"`
 		Items                *Schema       `json:"items,omitempty" yaml:"items,omitempty"`
-		MinItems             TypeInteger   `json:"minItems,omitempty" yaml:"minItems,omitempty"`
-		MaxItems             TypeInteger   `json:"maxItems,omitempty" yaml:"maxItems,omitempty"`
+		MinItems             Integer       `json:"minItems,omitempty" yaml:"minItems,omitempty"`
+		MaxItems             Integer       `json:"maxItems,omitempty" yaml:"maxItems,omitempty"`
 		UniqueItems          Boolean       `json:"uniqueItems,omitempty" yaml:"uniqueItems,omitempty"`
 		Format               Format        `json:"format,omitempty" yaml:"format,omitempty"`
-		MinLength            TypeInteger   `json:"minLength,omitempty" yaml:"minLength,omitempty"`
-		MaxLength            TypeInteger   `json:"maxLength,omitempty" yaml:"maxLength,omitempty"`
+		MinLength            Integer       `json:"minLength,omitempty" yaml:"minLength,omitempty"`
+		MaxLength            Integer       `json:"maxLength,omitempty" yaml:"maxLength,omitempty"`
 		Pattern              String        `json:"pattern,omitempty" yaml:"pattern,omitempty"`
 		Required             []String      `json:"required,omitempty" yaml:"required,omitempty"`
 		Properties           SchemaMap     `json:"properties,omitempty" yaml:"properties,omitempty"`
